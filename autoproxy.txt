@@ -1256,6 +1256,7 @@
 ||alibabacloud.com.sg:@!cn
 ||alibabacloud.com.tw:@!cn
 ||alibabacloud.com:@!cn
+||alibabacloudsso.com:@!cn
 ||alicloud.com:@!cn
 ||alienware.ae
 ||alienware.at
