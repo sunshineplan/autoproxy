@@ -1598,7 +1598,7 @@
 ||analytics-alv.google.com
 ||analytics.cloud.unity3d.com,@telemetry
 ||analytics.facebook.com
-||analytics.tiktok.com
+||analytics.tiktok.com:@!cn,@ads
 ||analytics.vk.com
 ||analytics.vpc.duolingo.com,@telemetry
 ||analytictech.com
@@ -15764,6 +15764,7 @@
 ||opac-project.eu
 ||openai.com
 ||openai.org
+||openaimerge.com
 ||openamt.com
 ||openapiplatform.com
 ||openapiservice.com
@@ -18195,6 +18196,7 @@
 ||seaofsolitude.com
 ||seaporn.org
 ||search.xxx
+||searchgpt.com
 ||searchlightpictures.com
 ||seasidestory.tokyo
 ||seattlespheres.com
@@ -23940,6 +23942,10 @@
 |https://ntppool2.time.nl
 |http://o1158394.ingest.us.sentry.io:@telemetry
 |https://o1158394.ingest.us.sentry.io:@telemetry
+|http://o207216.ingest.sentry.io,@telemetry
+|https://o207216.ingest.sentry.io,@telemetry
+|http://o207216.ingest.us.sentry.io,@telemetry
+|https://o207216.ingest.us.sentry.io,@telemetry
 |http://o33249.ingest.sentry.io,@telemetry
 |https://o33249.ingest.sentry.io,@telemetry
 |http://o33249.ingest.us.sentry.io,@telemetry
