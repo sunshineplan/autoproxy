@@ -1230,6 +1230,7 @@
 ||alexanderstreet.com
 ||alfa.me
 ||alfabank.ru
+||alfabank.sale
 ||alfabank.st
 ||alfadirect.ru
 ||alfera.com.hk
@@ -6454,6 +6455,7 @@
 ||doubleclick-cn.net
 ||doubleclick.cn
 ||doubleclick.com
+||doubleclick.ne.jp
 ||doubleclick.net
 ||doufurufabu.xyz
 ||doujin-eromanga.com
@@ -8695,6 +8697,7 @@
 ||g-tun.com
 ||g-tvapp.com
 ||g-xxxhub.com
+||g.ai
 ||g.co
 ||g.dev
 ||g.mindbox.ru
@@ -19643,6 +19646,7 @@
 ||t-ofp.ru
 ||t-pulse.ru
 ||t-splines.com
+||t-static-wv.ru
 ||t-static.ru
 ||t-stekovka.ru
 ||t-tech.dev
@@ -19728,6 +19732,7 @@
 ||taylorfrancis.com
 ||tb-esim.ru
 ||tb.pro
+||tb.ru
 ||tbank-online.com
 ||tbank.ru
 ||tbib.org
@@ -20140,6 +20145,7 @@
 ||timestalks.com
 ||timeweb.cloud
 ||timeweb.com
+||timeweb.org
 ||timeweb.tech
 ||timewebcloud.kz
 ||timi1.me
@@ -20525,8 +20531,11 @@
 ||tvnaviweb.jp
 ||tvoyodbo.online
 ||tvpromise.com
+||tw1.ru
+||tw1.su
 ||tw985.com
 ||twavking.com
+||twc1.net
 ||twca.com.tw
 ||twcomix.com
 ||twcstorage.ru
@@ -20702,6 +20711,7 @@
 ||uncensoredsexparties.com
 ||underhentai.net
 ||underlords.com
+||undetectable.ai
 ||unext-info.jp
 ||unext.co.jp
 ||unext.jp
@@ -21909,6 +21919,7 @@
 ||webpkgcache.com
 ||webrtc.org
 ||website-files.com
+||webtm.ru
 ||webtoons.com
 ||webtoonscorp.com
 ||webtype.com
@@ -23248,6 +23259,7 @@
 ||youtrannytube.com
 ||youtu.be
 ||youtube
+||youtube-3rd-party.com
 ||youtube-nocookie.com
 ||youtube.ae
 ||youtube.al
