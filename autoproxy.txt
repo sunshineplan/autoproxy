@@ -15771,6 +15771,7 @@
 ||opac-project.eu
 ||openai.com
 ||openai.org
+||openaifoundation.org
 ||openaimerge.com
 ||openamt.com
 ||openapiplatform.com
@@ -19659,6 +19660,7 @@
 ||t.me
 ||t2.ru
 ||t66y.com
+||tabbit.ai
 ||taboola.com
 ||tabooporn.tv
 ||tabooporns.com
