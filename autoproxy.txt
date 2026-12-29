@@ -837,9 +837,12 @@
 ||adporn.cc
 ||adpornu.xyz
 ||ads-api.duolingo.com
+||ads-api.tiktok.com:@!cn,@ads
 ||ads-pixiv.net
+||ads-sg.tiktok.com:@!cn,@ads
 ||ads-twitter.com
 ||ads.sber.ru
+||ads.tiktok.com:@!cn,@ads
 ||ads.viqeo.tv
 ||ads.yahoo.com
 ||ads.yandex.ru
@@ -1298,6 +1301,7 @@
 ||alienware.se
 ||alienware.us
 ||alive-project.com
+||alive.bar
 ||aliveipc.com
 ||aliveitsm.com
 ||aliveprofiler.com
@@ -1598,9 +1602,10 @@
 ||analtime.org
 ||analvids.com
 ||analytics-alv.google.com
+||analytics-sg.tiktok.com:@!cn,@telemetry
 ||analytics.cloud.unity3d.com,@telemetry
 ||analytics.facebook.com
-||analytics.tiktok.com:@!cn,@ads
+||analytics.tiktok.com:@!cn,@telemetry
 ||analytics.vk.com
 ||analytics.vpc.duolingo.com,@telemetry
 ||analytictech.com
@@ -2066,6 +2071,7 @@
 ||applezh.com
 ||applf.com
 ||applfe.com
+||applicationinsights.azure.com:@telemetry
 ||applicationinsights.io:@telemetry
 ||applicationinsights.net:@telemetry
 ||applle.com
@@ -9271,6 +9277,7 @@
 ||google-syndication.com
 ||google.ad
 ||google.ae
+||google.ai
 ||google.al
 ||google.am
 ||google.as
@@ -11104,7 +11111,6 @@
 ||imtintl.com
 ||imzog.com
 ||in-bank.ru
-||in.applicationinsights.azure.com:@telemetry
 ||inaporn.com
 ||inasian.club
 ||inbox.ru
@@ -11249,6 +11255,7 @@
 ||instgram.com
 ||instituteofwar.org
 ||insuyo.xyz
+||int-azure-api.net
 ||intagram.com
 ||intagrm.com
 ||intc.com
@@ -14709,6 +14716,7 @@
 ||namethatporn.com
 ||namethatpornad.com
 ||nan-net.com
+||nano.org
 ||nantobank.co.jp
 ||naoconto.com
 ||napiszex.com
@@ -17652,6 +17660,7 @@
 ||regiongold.com
 ||registerhulu.com
 ||registeridm.com
+||regprivate.ru
 ||reiporno.com
 ||relap.mail.ru
 ||relateiq.com
@@ -19345,6 +19354,7 @@
 ||starott.com
 ||starp2p.com
 ||starplus.com
+||starrails.com
 ||starship-ent.com
 ||starsze.icu
 ||start.com
@@ -20844,6 +20854,7 @@
 ||usvimosquito.com
 ||usvimosquitoproject.com
 ||utdstc.com
+||utopia.cool
 ||uug22.com
 ||uug23.com
 ||uug25.com
@@ -22166,6 +22177,7 @@
 ||wimpmusic.com
 ||windows
 ||windows-int.net
+||windows-ppe.net
 ||windows.com
 ||windows.net
 ||windows.nl
@@ -23735,6 +23747,8 @@
 |https://adfstat.yandex.ru
 |http://adobeereg.com
 |https://adobeereg.com
+|http://ads-api.twitter.com
+|https://ads-api.twitter.com
 |http://ads-gate.wildberries.ru
 |https://ads-gate.wildberries.ru
 |http://ads-img.mozilla.org
@@ -23915,8 +23929,6 @@
 |https://databank.worldbank.org
 |http://datarouter.apps.netherrealm.com
 |https://datarouter.apps.netherrealm.com
-|http://dc.applicationinsights.azure.com:@telemetry
-|https://dc.applicationinsights.azure.com:@telemetry
 |http://dc.services.visualstudio.com:@telemetry
 |https://dc.services.visualstudio.com:@telemetry
 |http://deribit.cdn.prismic.io
@@ -23975,8 +23987,6 @@
 |https://link.theplatform.com
 |http://live-patreon-marketing.pantheonsite.io
 |https://live-patreon-marketing.pantheonsite.io
-|http://live.applicationinsights.azure.com:@telemetry
-|https://live.applicationinsights.azure.com:@telemetry
 |http://log.strm.yandex.ru,@telemetry
 |https://log.strm.yandex.ru,@telemetry
 |http://loyalnost-adv.ozon.ru
@@ -24163,6 +24173,10 @@
 |https://stats.telega.info,@telemetry
 |http://stats.vk-portal.net,@telemetry
 |https://stats.vk-portal.net,@telemetry
+|http://stats.wordpress.com:@telemetry
+|https://stats.wordpress.com:@telemetry
+|http://stats.wp.com:@telemetry
+|https://stats.wp.com:@telemetry
 |http://stdtime.gov.hk
 |https://stdtime.gov.hk
 |http://straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
@@ -24376,3 +24390,4 @@
 /^epicgames-download\d\.akamaized\.net$/
 /^ewcdn[0-9]+\.nowe\.com$/
 /^hses[1-7]?\.akamaized\.net$/
+/^productionresultssa\d+\.blob\.core\.windows\.net$/
